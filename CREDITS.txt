@@ -1,0 +1,2 @@
+Human models (assets/human_*.npz): derived from MakeHuman base mesh, targets and rig, released as CC0 1.0.
+https://github.com/makehumancommunity/makehuman
